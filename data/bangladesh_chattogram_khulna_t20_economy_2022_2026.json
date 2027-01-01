@@ -1,0 +1,64 @@
+{
+  "dataset_id": "bangladesh_chattogram_khulna_t20_economy_2022_2026",
+  "cluster_id": "BD-Cluster-2",
+  "region": "Bangladesh",
+  "published_date": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "row_count": 6,
+  "records": [
+    {
+      "venue": "Zahur Ahmed Chowdhury Stadium",
+      "bowling_phase": "Powerplay (1-6)",
+      "pace_econ": 8.42,
+      "spin_econ": 7.65,
+      "boundary_rate_pct": 22.8,
+      "dot_ball_pct": 41.2,
+      "wind_gust_kmh": 16.4
+    },
+    {
+      "venue": "Zahur Ahmed Chowdhury Stadium",
+      "bowling_phase": "Middle Overs (7-15)",
+      "pace_econ": 8.15,
+      "spin_econ": 7.18,
+      "boundary_rate_pct": 13.4,
+      "dot_ball_pct": 34.6,
+      "wind_gust_kmh": 18.2
+    },
+    {
+      "venue": "Zahur Ahmed Chowdhury Stadium",
+      "bowling_phase": "Death Overs (16-20)",
+      "pace_econ": 10.64,
+      "spin_econ": 9.12,
+      "boundary_rate_pct": 24.1,
+      "dot_ball_pct": 26.8,
+      "wind_gust_kmh": 17.5
+    },
+    {
+      "venue": "Sheikh Abu Naser Stadium, Khulna",
+      "bowling_phase": "Powerplay (1-6)",
+      "pace_econ": 7.88,
+      "spin_econ": 7.21,
+      "boundary_rate_pct": 19.6,
+      "dot_ball_pct": 43.5,
+      "wind_gust_kmh": 11.8
+    },
+    {
+      "venue": "Sheikh Abu Naser Stadium, Khulna",
+      "bowling_phase": "Middle Overs (7-15)",
+      "pace_econ": 7.62,
+      "spin_econ": 6.74,
+      "boundary_rate_pct": 11.8,
+      "dot_ball_pct": 37.9,
+      "wind_gust_kmh": 12.1
+    },
+    {
+      "venue": "Cox's Bazar Sheikh Kamal Intl",
+      "bowling_phase": "Middle Overs (7-15)",
+      "pace_econ": 7.79,
+      "spin_econ": 6.89,
+      "boundary_rate_pct": 12.3,
+      "dot_ball_pct": 36.8,
+      "wind_gust_kmh": 21.3
+    }
+  ]
+}
