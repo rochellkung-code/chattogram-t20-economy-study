@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rochellkung-code.github.io/chattogram-t20-economy-study/sitemap.xml
